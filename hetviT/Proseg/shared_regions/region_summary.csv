@@ -1,0 +1,4 @@
+region,x_min,x_max,y_min,y_max,buffer,core_transcripts,total_transcripts,annotated_cells
+stem_immunity,9000,10000,1000,2000,50,167412,199640,6397
+tumor_epithelium,6500,7500,2500,3500,50,190635,222030,6942
+stroma,5500,6500,3250,4250,50,161344,186514,5090

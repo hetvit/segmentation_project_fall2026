@@ -1,0 +1,19 @@
+region,marker_group,marker_transcripts,percentage
+stem_immunity,Immune,1653,0.9873844168876783
+stem_immunity,Stem immunity,1364,0.814756409337443
+stem_immunity,mregDC,428,0.2556567032231859
+stem_immunity,Treg,588,0.35122930255895635
+stem_immunity,Tumor epithelium,187,0.1117004754736817
+stem_immunity,Stroma,3544,2.116933075287315
+tumor_epithelium,Immune,960,0.5035801400582265
+tumor_epithelium,Stem immunity,396,0.20772680777401842
+tumor_epithelium,mregDC,496,0.260183072363417
+tumor_epithelium,Treg,212,0.111207280929525
+tumor_epithelium,Tumor epithelium,971,0.5093503291630603
+tumor_epithelium,Stroma,767,0.40233954940068717
+stroma,Immune,1169,0.7245388734629116
+stroma,Stem immunity,478,0.29626140420468067
+stroma,mregDC,367,0.22746429988099962
+stroma,Treg,347,0.2150684252280841
+stroma,Tumor epithelium,275,0.17044327647758825
+stroma,Stroma,7037,4.361488496628322

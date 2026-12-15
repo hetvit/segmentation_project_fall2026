@@ -1,0 +1,147 @@
+region,annotation_level,cell_type,count,percentage
+stem_immunity,type_lvl1,Lymphocyte,1939,30.311083320306395
+stem_immunity,type_lvl1,Myeloid,1507,23.557917773956543
+stem_immunity,type_lvl1,Plasma,968,15.132093168672816
+stem_immunity,type_lvl1,Fibroblast,873,13.647022041581991
+stem_immunity,type_lvl1,Epithelial,516,8.066281069251211
+stem_immunity,type_lvl1,Endothelial,377,5.893387525402533
+stem_immunity,type_lvl1,Pericyte,133,2.0790995779271535
+stem_immunity,type_lvl1,Mast,42,0.65655776145068
+stem_immunity,type_lvl1,SmoothMuscle,42,0.65655776145068
+stem_immunity,type_lvl2,Plasma,968,15.132093168672816
+stem_immunity,type_lvl2,Epithelial,516,8.066281069251211
+stem_immunity,type_lvl2,RSPO3+,435,6.8000625293106145
+stem_immunity,type_lvl2,Treg,383,5.987181491324058
+stem_immunity,type_lvl2,CD8 T,370,5.783961231827419
+stem_immunity,type_lvl2,MERTK+ Macrophage,327,5.111771142723152
+stem_immunity,type_lvl2,CD4 T,277,4.33015476004377
+stem_immunity,type_lvl2,SPP1+ Macrophage,275,4.2988901047365955
+stem_immunity,type_lvl2,FN+,267,4.173831483507894
+stem_immunity,type_lvl2,TCF7+ CD4 T,255,3.9862435516648427
+stem_immunity,type_lvl2,CXCL10+ Macrophage,206,3.2202594966390494
+stem_immunity,type_lvl2,ILC,196,3.0639362201031735
+stem_immunity,type_lvl2,Venous,186,2.907612943567297
+stem_immunity,type_lvl2,MARCO+ Macrophage,176,2.751289667031421
+stem_immunity,type_lvl2,B,158,2.4699077692668436
+stem_immunity,type_lvl2,Arterial,154,2.4073784586524933
+stem_immunity,type_lvl2,Pericyte,133,2.0790995779271535
+stem_immunity,type_lvl2,FCN1+LYZ+ Macrophage,123,1.922776301391277
+stem_immunity,type_lvl2,TCF7+ CD8 T,121,1.891511646084102
+stem_immunity,type_lvl2,CCL19+,114,1.7820853525089886
+stem_immunity,type_lvl2,FOLR2+CD14+ Macrophage,99,1.5476004377051742
+stem_immunity,type_lvl2,CXCL13+ CD4 T,98,1.5319681100515867
+stem_immunity,type_lvl2,LAMP3+CCL19+ mreg DC,62,0.9692043145224324
+stem_immunity,type_lvl2,CD1C+ITGAX+ DC,60,0.9379396592152571
+stem_immunity,type_lvl2,IL6+,57,0.8910426762544943
+stem_immunity,type_lvl2,MMP1+SOX4+ Myeloid,56,0.8754103486009067
+stem_immunity,type_lvl2,NCAM1+ S100B+ SEPP1+ Myeloid,52,0.8128810379865562
+stem_immunity,type_lvl2,Mast,42,0.65655776145068
+stem_immunity,type_lvl2,SmoothMuscle,42,0.65655776145068
+stem_immunity,type_lvl2,CXCL13+ CD8 T,38,0.5940284508363295
+stem_immunity,type_lvl2,TCF7+PD1+ CD8 T,38,0.5940284508363295
+stem_immunity,type_lvl2,Lymphatic,37,0.5783961231827419
+stem_immunity,type_lvl2,LAMP3+CD1C+ DC,26,0.4064405189932781
+stem_immunity,type_lvl2,FLT3+ DC,25,0.39080819133969047
+stem_immunity,type_lvl2,PLA2G7+ CCL18+ Macrophage,20,0.3126465530717524
+stem_immunity,type_lvl2,NK,5,0.0781616382679381
+stem_immunity,hubType,hybrid_hub,4755,74.33171799280913
+stem_immunity,hubType,tumor,955,14.928872909176176
+stem_immunity,hubType,vascular,630,9.8483664217602
+stem_immunity,hubType,immune_hub,57,0.8910426762544943
+tumor_epithelium,type_lvl1,Epithelial,4052,58.36934600979545
+tumor_epithelium,type_lvl1,Myeloid,1177,16.954768078363585
+tumor_epithelium,type_lvl1,Lymphocyte,892,12.849322961682512
+tumor_epithelium,type_lvl1,Endothelial,415,5.978104292711034
+tumor_epithelium,type_lvl1,Fibroblast,139,2.0023048112935755
+tumor_epithelium,type_lvl1,Plasma,118,1.6997983290118122
+tumor_epithelium,type_lvl1,Pericyte,102,1.4693171996542782
+tumor_epithelium,type_lvl1,SmoothMuscle,26,0.37453183520599254
+tumor_epithelium,type_lvl1,Mast,21,0.3025064822817632
+tumor_epithelium,type_lvl2,Epithelial,4052,58.36934600979545
+tumor_epithelium,type_lvl2,FOLR2+CD14+ Macrophage,315,4.537597234226448
+tumor_epithelium,type_lvl2,Venous,303,4.364736387208297
+tumor_epithelium,type_lvl2,CD8 T,287,4.134255257850763
+tumor_epithelium,type_lvl2,Treg,205,2.9530394698934024
+tumor_epithelium,type_lvl2,MARCO+ Macrophage,180,2.592912705272256
+tumor_epithelium,type_lvl2,MERTK+ Macrophage,146,2.1031403053874964
+tumor_epithelium,type_lvl2,CXCL10+ Macrophage,139,2.0023048112935755
+tumor_epithelium,type_lvl2,ILC,127,1.829443964275425
+tumor_epithelium,type_lvl2,SPP1+ Macrophage,122,1.7574186113511956
+tumor_epithelium,type_lvl2,Plasma,118,1.6997983290118122
+tumor_epithelium,type_lvl2,Arterial,105,1.512532411408816
+tumor_epithelium,type_lvl2,Pericyte,102,1.4693171996542782
+tumor_epithelium,type_lvl2,TCF7+ CD8 T,63,0.9075194468452895
+tumor_epithelium,type_lvl2,LAMP3+CCL19+ mreg DC,60,0.8643042350907519
+tumor_epithelium,type_lvl2,CD4 T,59,0.8498991645059061
+tumor_epithelium,type_lvl2,B,57,0.8210890233362144
+tumor_epithelium,type_lvl2,RSPO3+,54,0.7778738115816768
+tumor_epithelium,type_lvl2,NCAM1+ S100B+ SEPP1+ Myeloid,51,0.7346585998271391
+tumor_epithelium,type_lvl2,FN+,50,0.7202535292422932
+tumor_epithelium,type_lvl2,MMP1+SOX4+ Myeloid,44,0.6338231057332181
+tumor_epithelium,type_lvl2,CD1C+ITGAX+ DC,37,0.5329876116392971
+tumor_epithelium,type_lvl2,FCN1+LYZ+ Macrophage,31,0.4465571881302218
+tumor_epithelium,type_lvl2,CXCL13+ CD4 T,27,0.3889369057908384
+tumor_epithelium,type_lvl2,FLT3+ DC,26,0.37453183520599254
+tumor_epithelium,type_lvl2,SmoothMuscle,26,0.37453183520599254
+tumor_epithelium,type_lvl2,TCF7+ CD4 T,26,0.37453183520599254
+tumor_epithelium,type_lvl2,IL6+,25,0.3601267646211466
+tumor_epithelium,type_lvl2,CXCL13+ CD8 T,24,0.34572169403630076
+tumor_epithelium,type_lvl2,Mast,21,0.3025064822817632
+tumor_epithelium,type_lvl2,LAMP3+CD1C+ DC,20,0.28810141169691733
+tumor_epithelium,type_lvl2,TCF7+PD1+ CD8 T,10,0.14405070584845867
+tumor_epithelium,type_lvl2,CCL19+,10,0.14405070584845867
+tumor_epithelium,type_lvl2,Lymphatic,7,0.10083549409392106
+tumor_epithelium,type_lvl2,NK,7,0.10083549409392106
+tumor_epithelium,type_lvl2,PLA2G7+ CCL18+ Macrophage,6,0.08643042350907519
+tumor_epithelium,hubType,tumor,5921,85.29242293287237
+tumor_epithelium,hubType,vascular,634,9.13281475079228
+tumor_epithelium,hubType,hybrid_hub,387,5.57476231633535
+stroma,type_lvl1,Myeloid,1092,21.453831041257367
+stroma,type_lvl1,Lymphocyte,1065,20.923379174852652
+stroma,type_lvl1,Epithelial,978,19.214145383104125
+stroma,type_lvl1,Fibroblast,764,15.009823182711198
+stroma,type_lvl1,Plasma,599,11.768172888015718
+stroma,type_lvl1,Endothelial,340,6.679764243614931
+stroma,type_lvl1,Pericyte,178,3.4970530451866404
+stroma,type_lvl1,SmoothMuscle,58,1.1394891944990178
+stroma,type_lvl1,Mast,16,0.3143418467583497
+stroma,type_lvl2,Epithelial,978,19.214145383104125
+stroma,type_lvl2,Plasma,599,11.768172888015718
+stroma,type_lvl2,RSPO3+,349,6.856581532416503
+stroma,type_lvl2,FN+,338,6.640471512770137
+stroma,type_lvl2,CD8 T,276,5.422396856581533
+stroma,type_lvl2,Treg,235,4.616895874263261
+stroma,type_lvl2,MERTK+ Macrophage,191,3.7524557956777995
+stroma,type_lvl2,SPP1+ Macrophage,190,3.732809430255403
+stroma,type_lvl2,MARCO+ Macrophage,181,3.555992141453831
+stroma,type_lvl2,Pericyte,178,3.4970530451866404
+stroma,type_lvl2,Venous,175,3.43811394891945
+stroma,type_lvl2,ILC,150,2.9469548133595285
+stroma,type_lvl2,Arterial,148,2.907662082514735
+stroma,type_lvl2,CXCL10+ Macrophage,140,2.75049115913556
+stroma,type_lvl2,FOLR2+CD14+ Macrophage,115,2.2593320235756384
+stroma,type_lvl2,CD4 T,114,2.239685658153242
+stroma,type_lvl2,TCF7+ CD8 T,87,1.7092337917485265
+stroma,type_lvl2,FCN1+LYZ+ Macrophage,81,1.5913555992141455
+stroma,type_lvl2,SmoothMuscle,58,1.1394891944990178
+stroma,type_lvl2,TCF7+ CD4 T,56,1.100196463654224
+stroma,type_lvl2,B,50,0.9823182711198428
+stroma,type_lvl2,CXCL13+ CD4 T,49,0.962671905697446
+stroma,type_lvl2,NCAM1+ S100B+ SEPP1+ Myeloid,47,0.9233791748526523
+stroma,type_lvl2,IL6+,45,0.8840864440078585
+stroma,type_lvl2,MMP1+SOX4+ Myeloid,34,0.6679764243614931
+stroma,type_lvl2,CD1C+ITGAX+ DC,32,0.6286836935166994
+stroma,type_lvl2,CCL19+,32,0.6286836935166994
+stroma,type_lvl2,LAMP3+CCL19+ mreg DC,31,0.6090373280943026
+stroma,type_lvl2,TCF7+PD1+ CD8 T,23,0.4518664047151277
+stroma,type_lvl2,PLA2G7+ CCL18+ Macrophage,20,0.3929273084479371
+stroma,type_lvl2,CXCL13+ CD8 T,20,0.3929273084479371
+stroma,type_lvl2,Lymphatic,17,0.33398821218074654
+stroma,type_lvl2,Mast,16,0.3143418467583497
+stroma,type_lvl2,LAMP3+CD1C+ DC,16,0.3143418467583497
+stroma,type_lvl2,FLT3+ DC,14,0.275049115913556
+stroma,type_lvl2,NK,5,0.09823182711198428
+stroma,hubType,tumor,2269,44.577603143418465
+stroma,hubType,hybrid_hub,1568,30.80550098231827
+stroma,hubType,vascular,1058,20.785854616895875
+stroma,hubType,immune_hub,195,3.831041257367387
