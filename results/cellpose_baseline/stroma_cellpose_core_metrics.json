@@ -1,0 +1,45 @@
+{
+  "n_transcripts_total (excl. blanks)": 160328,
+  "pct_blank_probes_inside_cells": 83.87,
+  "n_transcripts_assigned": 139359,
+  "frac_transcripts_assigned": 0.8692,
+  "n_cells": 10799,
+  "transcripts_per_cell_median": 10.0,
+  "transcripts_per_cell_mean": 12.9,
+  "genes_per_cell_median": 8.0,
+  "genes_per_cell_mean": 9.55,
+  "approx_diameter_median": 6.91,
+  "impossible_marker_pairs": {
+    "T cell + Epithelial": {
+      "n_cells": 25,
+      "pct_of_cells": 0.232
+    },
+    "T cell + B cell": {
+      "n_cells": 39,
+      "pct_of_cells": 0.361
+    },
+    "T cell + Fibroblast": {
+      "n_cells": 230,
+      "pct_of_cells": 2.13
+    },
+    "Epithelial + Fibroblast": {
+      "n_cells": 13,
+      "pct_of_cells": 0.12
+    },
+    "Epithelial + Macrophage": {
+      "n_cells": 81,
+      "pct_of_cells": 0.75
+    },
+    "Epithelial + Endothelial": {
+      "n_cells": 23,
+      "pct_of_cells": 0.213
+    }
+  },
+  "marker_genes_not_in_panel": [],
+  "method": "cellpose_segmentation",
+  "region": {
+    "x0": 5500.0,
+    "y0": 3250.0,
+    "size": 1000.0
+  }
+}

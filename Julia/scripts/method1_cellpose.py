@@ -190,7 +190,7 @@ def plot(df, per_cell, metrics, out_png, title):
     ax[0, 0].set_aspect("equal")
     ax[0, 0].set_title(f"Transcripts ({metrics['frac_transcripts_assigned']:.1%} in cells)")
     leg = ax[0, 0].legend(fontsize=8, loc="upper right")
-    for h in leg.legend_handles:
+    for h in leg.legendHandles:
         h.set_sizes([20])
 
     # 2. transcripts per cell
