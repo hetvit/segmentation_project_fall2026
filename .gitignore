@@ -1,2 +1,8 @@
 
 hetviT/Proseg/data/
+/tools/baysor-0.9.0-macos-arm64/
+/tools/baysor.tar.gz
+/results/cellpose_baseline/hub_cellpose_cell_by_gene.csv
+/results/cellpose_baseline/hub_cellpose_metrics.json
+/results/cellpose_baseline/hub_cellpose_per_cell.csv
+/results/cellpose_baseline/hub_cellpose_summary.png
