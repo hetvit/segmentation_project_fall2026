@@ -1,0 +1,10 @@
+Actual,Endothelial,Epithelial,Fibroblast,Lymphocyte,Mast,Myeloid,Pericyte,Plasma,SmoothMuscle
+Endothelial,1882,22,132,2326,404,1046,114,503,282
+Epithelial,1000,4922,90,20078,3215,9410,26,2123,138
+Fibroblast,717,37,2253,923,331,721,201,528,938
+Lymphocyte,98,23,49,18956,932,2868,14,998,77
+Mast,2,0,1,247,324,54,0,14,2
+Myeloid,152,10,30,6848,1974,23982,3,614,41
+Pericyte,270,8,62,283,100,154,653,87,391
+Plasma,27,5,100,497,158,442,18,5937,157
+SmoothMuscle,42,0,16,26,19,16,16,9,451

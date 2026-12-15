@@ -1,8 +1,31 @@
-
+# Raw data
 hetviT/Proseg/data/
+
+# Baysor tools
 /tools/baysor-0.9.0-macos-arm64/
 /tools/baysor.tar.gz
+
+# Cellpose baseline outputs
 /results/cellpose_baseline/hub_cellpose_cell_by_gene.csv
 /results/cellpose_baseline/hub_cellpose_metrics.json
 /results/cellpose_baseline/hub_cellpose_per_cell.csv
 /results/cellpose_baseline/hub_cellpose_summary.png
+
+# Raw ProSeg segmentation outputs
+hetviT/Proseg/results/stem_immunity/
+hetviT/Proseg/results/stem_immunity_pilot/
+hetviT/Proseg/results/tumor_epithelium/
+hetviT/Proseg/results/stroma/
+
+# Intermediate expression matrices
+hetviT/Proseg/results/expression/*_expression.csv
+
+# Local environment and editor settings
+.venv/
+.vscode/
+__pycache__/
+*.pyc
+
+# ProSeg debugging files
+membership_debug.txt
+rebalanced_membership_debug.txt
