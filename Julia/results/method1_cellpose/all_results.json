@@ -1,0 +1,610 @@
+{
+ "hub | Cellpose (Method 1)": {
+  "n_transcripts_total (excl. blanks)": 65394,
+  "pct_blank_probes_inside_cells": 79.09,
+  "n_transcripts_assigned": 56339,
+  "frac_transcripts_assigned": 0.8615,
+  "n_cells": 7041,
+  "transcripts_per_cell_median": 6.0,
+  "transcripts_per_cell_mean": 8.0,
+  "genes_per_cell_median": 5.0,
+  "genes_per_cell_mean": 6.29,
+  "approx_diameter_median": 5.94,
+  "impossible_marker_pairs": {
+   "T cell + Epithelial": {
+    "n_cells": 0,
+    "pct_of_cells": 0.0
+   },
+   "T cell + B cell": {
+    "n_cells": 8,
+    "pct_of_cells": 0.114
+   },
+   "T cell + Fibroblast": {
+    "n_cells": 29,
+    "pct_of_cells": 0.412
+   },
+   "Epithelial + Fibroblast": {
+    "n_cells": 4,
+    "pct_of_cells": 0.057
+   },
+   "Epithelial + Macrophage": {
+    "n_cells": 5,
+    "pct_of_cells": 0.071
+   },
+   "Epithelial + Endothelial": {
+    "n_cells": 6,
+    "pct_of_cells": 0.085
+   }
+  },
+  "marker_genes_not_in_panel": [],
+  "clustering": {
+   "cells_used_for_clustering": 4513,
+   "pct_cells_with_enough_RNA": 64.1,
+   "n_leiden_clusters": 20,
+   "silhouette_leiden": 0.052,
+   "silhouette_marker_types": -0.022,
+   "cluster_purity": 0.498
+  },
+  "cell_type_pct": {
+   "Unassigned": 37.8,
+   "Macrophage": 17.2,
+   "Fibroblast": 10.8,
+   "mregDC": 9.7,
+   "Endothelial": 7.1,
+   "T (other)": 5.2,
+   "Smooth muscle": 3.4,
+   "B": 3.1,
+   "Plasma": 2.6,
+   "Neutrophil": 1.3,
+   "Mast": 0.8,
+   "CD8 T": 0.7,
+   "Epithelial": 0.2,
+   "Treg": 0.1
+  },
+  "mregDC_Treg_test": {
+   "n_mregDC": 681,
+   "n_Treg": 10,
+   "pct_mregDC_with_Treg_within_30um": 4.3,
+   "pct_expected_by_chance": 3.2,
+   "enrichment_ratio": 1.34,
+   "p_value_permutation": 0.2158
+  },
+  "analysis_runtime_s": 7.5,
+  "region": {
+   "x0": 3444.6683,
+   "y0": 2831.61816,
+   "size": 1000
+  }
+ },
+ "hub | Baysor+prior (Method 2, reference)": {
+  "n_transcripts_total (excl. blanks)": 65394,
+  "pct_blank_probes_inside_cells": 52.14,
+  "n_transcripts_assigned": 40831,
+  "frac_transcripts_assigned": 0.6244,
+  "n_cells": 2656,
+  "transcripts_per_cell_median": 14.0,
+  "transcripts_per_cell_mean": 15.37,
+  "genes_per_cell_median": 10.0,
+  "genes_per_cell_mean": 10.94,
+  "approx_diameter_median": 8.73,
+  "impossible_marker_pairs": {
+   "T cell + Epithelial": {
+    "n_cells": 0,
+    "pct_of_cells": 0.0
+   },
+   "T cell + B cell": {
+    "n_cells": 6,
+    "pct_of_cells": 0.226
+   },
+   "T cell + Fibroblast": {
+    "n_cells": 24,
+    "pct_of_cells": 0.904
+   },
+   "Epithelial + Fibroblast": {
+    "n_cells": 3,
+    "pct_of_cells": 0.113
+   },
+   "Epithelial + Macrophage": {
+    "n_cells": 6,
+    "pct_of_cells": 0.226
+   },
+   "Epithelial + Endothelial": {
+    "n_cells": 3,
+    "pct_of_cells": 0.113
+   }
+  },
+  "marker_genes_not_in_panel": [],
+  "clustering": {
+   "cells_used_for_clustering": 2629,
+   "pct_cells_with_enough_RNA": 99.0,
+   "n_leiden_clusters": 13,
+   "silhouette_leiden": 0.043,
+   "silhouette_marker_types": -0.017,
+   "cluster_purity": 0.557
+  },
+  "cell_type_pct": {
+   "Macrophage": 25.9,
+   "mregDC": 19.2,
+   "Unassigned": 13.9,
+   "Fibroblast": 12.0,
+   "Endothelial": 8.7,
+   "T (other)": 5.9,
+   "B": 3.8,
+   "Plasma": 3.4,
+   "Smooth muscle": 2.9,
+   "Neutrophil": 1.5,
+   "Mast": 1.0,
+   "CD8 T": 0.9,
+   "Epithelial": 0.5,
+   "Treg": 0.2
+  },
+  "mregDC_Treg_test": {
+   "n_mregDC": 510,
+   "n_Treg": 6,
+   "pct_mregDC_with_Treg_within_30um": 4.3,
+   "pct_expected_by_chance": 2.5,
+   "enrichment_ratio": 1.76,
+   "p_value_permutation": 0.0709
+  },
+  "analysis_runtime_s": 0.5,
+  "region": {
+   "x0": 3444.6683,
+   "y0": 2831.61816,
+   "size": 1000
+  }
+ },
+ "tumor | Cellpose (Method 1)": {
+  "n_transcripts_total (excl. blanks)": 190540,
+  "pct_blank_probes_inside_cells": 78.34,
+  "n_transcripts_assigned": 155630,
+  "frac_transcripts_assigned": 0.8168,
+  "n_cells": 9412,
+  "transcripts_per_cell_median": 13.0,
+  "transcripts_per_cell_mean": 16.54,
+  "genes_per_cell_median": 9.0,
+  "genes_per_cell_mean": 10.79,
+  "approx_diameter_median": 7.52,
+  "impossible_marker_pairs": {
+   "T cell + Epithelial": {
+    "n_cells": 52,
+    "pct_of_cells": 0.552
+   },
+   "T cell + B cell": {
+    "n_cells": 12,
+    "pct_of_cells": 0.127
+   },
+   "T cell + Fibroblast": {
+    "n_cells": 33,
+    "pct_of_cells": 0.351
+   },
+   "Epithelial + Fibroblast": {
+    "n_cells": 28,
+    "pct_of_cells": 0.297
+   },
+   "Epithelial + Macrophage": {
+    "n_cells": 340,
+    "pct_of_cells": 3.612
+   },
+   "Epithelial + Endothelial": {
+    "n_cells": 69,
+    "pct_of_cells": 0.733
+   }
+  },
+  "marker_genes_not_in_panel": [],
+  "clustering": {
+   "cells_used_for_clustering": 8308,
+   "pct_cells_with_enough_RNA": 88.3,
+   "n_leiden_clusters": 16,
+   "silhouette_leiden": -0.028,
+   "silhouette_marker_types": -0.024,
+   "cluster_purity": 0.563
+  },
+  "cell_type_pct": {
+   "Unassigned": 38.1,
+   "Macrophage": 34.6,
+   "T (other)": 10.9,
+   "Epithelial": 4.3,
+   "Endothelial": 2.9,
+   "CD8 T": 2.8,
+   "Smooth muscle": 1.6,
+   "Neutrophil": 1.6,
+   "Fibroblast": 1.3,
+   "mregDC": 0.6,
+   "B": 0.5,
+   "Plasma": 0.5,
+   "Treg": 0.2,
+   "Mast": 0.1
+  },
+  "mregDC_Treg_test": {
+   "n_mregDC": 61,
+   "n_Treg": 19,
+   "pct_mregDC_with_Treg_within_30um": 9.8,
+   "pct_expected_by_chance": 5.4,
+   "enrichment_ratio": 1.82,
+   "p_value_permutation": 0.1229
+  },
+  "analysis_runtime_s": 1.8,
+  "region": {
+   "x0": 6694.6683,
+   "y0": 581.61816,
+   "size": 1000
+  }
+ },
+ "tumor | Baysor+prior (Method 2, reference)": {
+  "n_transcripts_total (excl. blanks)": 190540,
+  "pct_blank_probes_inside_cells": 87.57,
+  "n_transcripts_assigned": 173593,
+  "frac_transcripts_assigned": 0.9111,
+  "n_cells": 8140,
+  "transcripts_per_cell_median": 19.0,
+  "transcripts_per_cell_mean": 21.33,
+  "genes_per_cell_median": 12.0,
+  "genes_per_cell_mean": 13.21,
+  "approx_diameter_median": 8.71,
+  "impossible_marker_pairs": {
+   "T cell + Epithelial": {
+    "n_cells": 59,
+    "pct_of_cells": 0.725
+   },
+   "T cell + B cell": {
+    "n_cells": 13,
+    "pct_of_cells": 0.16
+   },
+   "T cell + Fibroblast": {
+    "n_cells": 37,
+    "pct_of_cells": 0.455
+   },
+   "Epithelial + Fibroblast": {
+    "n_cells": 27,
+    "pct_of_cells": 0.332
+   },
+   "Epithelial + Macrophage": {
+    "n_cells": 363,
+    "pct_of_cells": 4.459
+   },
+   "Epithelial + Endothelial": {
+    "n_cells": 64,
+    "pct_of_cells": 0.786
+   }
+  },
+  "marker_genes_not_in_panel": [],
+  "clustering": {
+   "cells_used_for_clustering": 8075,
+   "pct_cells_with_enough_RNA": 99.2,
+   "n_leiden_clusters": 12,
+   "silhouette_leiden": 0.04,
+   "silhouette_marker_types": -0.026,
+   "cluster_purity": 0.589
+  },
+  "cell_type_pct": {
+   "Macrophage": 41.9,
+   "Unassigned": 26.8,
+   "T (other)": 12.4,
+   "Epithelial": 5.2,
+   "Endothelial": 3.3,
+   "CD8 T": 3.0,
+   "Neutrophil": 1.8,
+   "Smooth muscle": 1.7,
+   "Fibroblast": 1.4,
+   "mregDC": 0.8,
+   "B": 0.7,
+   "Plasma": 0.6,
+   "Treg": 0.2,
+   "Mast": 0.2
+  },
+  "mregDC_Treg_test": {
+   "n_mregDC": 66,
+   "n_Treg": 19,
+   "pct_mregDC_with_Treg_within_30um": 6.1,
+   "pct_expected_by_chance": 5.2,
+   "enrichment_ratio": 1.17,
+   "p_value_permutation": 0.4396
+  },
+  "analysis_runtime_s": 1.7,
+  "region": {
+   "x0": 6694.6683,
+   "y0": 581.61816,
+   "size": 1000
+  }
+ },
+ "stroma | Cellpose (Method 1)": {
+  "n_transcripts_total (excl. blanks)": 55828,
+  "pct_blank_probes_inside_cells": 79.49,
+  "n_transcripts_assigned": 47659,
+  "frac_transcripts_assigned": 0.8537,
+  "n_cells": 6577,
+  "transcripts_per_cell_median": 5.0,
+  "transcripts_per_cell_mean": 7.25,
+  "genes_per_cell_median": 5.0,
+  "genes_per_cell_mean": 5.57,
+  "approx_diameter_median": 5.69,
+  "impossible_marker_pairs": {
+   "T cell + Epithelial": {
+    "n_cells": 0,
+    "pct_of_cells": 0.0
+   },
+   "T cell + B cell": {
+    "n_cells": 24,
+    "pct_of_cells": 0.365
+   },
+   "T cell + Fibroblast": {
+    "n_cells": 51,
+    "pct_of_cells": 0.775
+   },
+   "Epithelial + Fibroblast": {
+    "n_cells": 2,
+    "pct_of_cells": 0.03
+   },
+   "Epithelial + Macrophage": {
+    "n_cells": 0,
+    "pct_of_cells": 0.0
+   },
+   "Epithelial + Endothelial": {
+    "n_cells": 0,
+    "pct_of_cells": 0.0
+   }
+  },
+  "marker_genes_not_in_panel": [],
+  "clustering": {
+   "cells_used_for_clustering": 3875,
+   "pct_cells_with_enough_RNA": 58.9,
+   "n_leiden_clusters": 21,
+   "silhouette_leiden": 0.053,
+   "silhouette_marker_types": -0.022,
+   "cluster_purity": 0.635
+  },
+  "cell_type_pct": {
+   "Fibroblast": 33.1,
+   "Unassigned": 30.2,
+   "Macrophage": 12.6,
+   "B": 7.1,
+   "Endothelial": 4.7,
+   "Smooth muscle": 3.8,
+   "T (other)": 3.5,
+   "Plasma": 3.0,
+   "mregDC": 0.7,
+   "Neutrophil": 0.4,
+   "Mast": 0.3,
+   "CD8 T": 0.2,
+   "Treg": 0.2,
+   "Epithelial": 0.1
+  },
+  "mregDC_Treg_test": {
+   "n_mregDC": 48,
+   "n_Treg": 14,
+   "pct_mregDC_with_Treg_within_30um": 16.7,
+   "pct_expected_by_chance": 5.1,
+   "enrichment_ratio": 3.28,
+   "p_value_permutation": 0.021
+  },
+  "analysis_runtime_s": 0.7,
+  "region": {
+   "x0": 4694.6683,
+   "y0": 5081.61816,
+   "size": 1000
+  }
+ },
+ "stroma | Baysor+prior (Method 2, reference)": {
+  "n_transcripts_total (excl. blanks)": 55828,
+  "pct_blank_probes_inside_cells": 40.73,
+  "n_transcripts_assigned": 31423,
+  "frac_transcripts_assigned": 0.5629,
+  "n_cells": 2102,
+  "transcripts_per_cell_median": 13.0,
+  "transcripts_per_cell_mean": 14.95,
+  "genes_per_cell_median": 9.0,
+  "genes_per_cell_mean": 10.01,
+  "approx_diameter_median": 8.63,
+  "impossible_marker_pairs": {
+   "T cell + Epithelial": {
+    "n_cells": 0,
+    "pct_of_cells": 0.0
+   },
+   "T cell + B cell": {
+    "n_cells": 23,
+    "pct_of_cells": 1.094
+   },
+   "T cell + Fibroblast": {
+    "n_cells": 47,
+    "pct_of_cells": 2.236
+   },
+   "Epithelial + Fibroblast": {
+    "n_cells": 2,
+    "pct_of_cells": 0.095
+   },
+   "Epithelial + Macrophage": {
+    "n_cells": 0,
+    "pct_of_cells": 0.0
+   },
+   "Epithelial + Endothelial": {
+    "n_cells": 0,
+    "pct_of_cells": 0.0
+   }
+  },
+  "marker_genes_not_in_panel": [],
+  "clustering": {
+   "cells_used_for_clustering": 2069,
+   "pct_cells_with_enough_RNA": 98.4,
+   "n_leiden_clusters": 12,
+   "silhouette_leiden": 0.027,
+   "silhouette_marker_types": -0.008,
+   "cluster_purity": 0.679
+  },
+  "cell_type_pct": {
+   "Fibroblast": 49.8,
+   "Macrophage": 13.3,
+   "Unassigned": 9.5,
+   "B": 7.5,
+   "Endothelial": 6.2,
+   "T (other)": 4.3,
+   "Smooth muscle": 3.6,
+   "Plasma": 2.9,
+   "mregDC": 1.5,
+   "Mast": 0.4,
+   "Treg": 0.4,
+   "CD8 T": 0.4,
+   "Neutrophil": 0.2,
+   "Epithelial": 0.1
+  },
+  "mregDC_Treg_test": {
+   "n_mregDC": 31,
+   "n_Treg": 8,
+   "pct_mregDC_with_Treg_within_30um": 6.5,
+   "pct_expected_by_chance": 3.5,
+   "enrichment_ratio": 1.87,
+   "p_value_permutation": 0.2847
+  },
+  "analysis_runtime_s": 0.3,
+  "region": {
+   "x0": 4694.6683,
+   "y0": 5081.61816,
+   "size": 1000
+  }
+ },
+ "whole_sample | Cellpose (Method 1)": {
+  "n_transcripts_total (excl. blanks)": 5999889,
+  "pct_blank_probes_inside_cells": 79.61,
+  "n_transcripts_assigned": 5069202,
+  "frac_transcripts_assigned": 0.8449,
+  "n_cells": 561069,
+  "transcripts_per_cell_median": 6.0,
+  "transcripts_per_cell_mean": 9.03,
+  "genes_per_cell_median": 5.0,
+  "genes_per_cell_mean": 6.79,
+  "approx_diameter_median": 6.09,
+  "impossible_marker_pairs": {
+   "T cell + Epithelial": {
+    "n_cells": 934,
+    "pct_of_cells": 0.166
+   },
+   "T cell + B cell": {
+    "n_cells": 938,
+    "pct_of_cells": 0.167
+   },
+   "T cell + Fibroblast": {
+    "n_cells": 2898,
+    "pct_of_cells": 0.517
+   },
+   "Epithelial + Fibroblast": {
+    "n_cells": 548,
+    "pct_of_cells": 0.098
+   },
+   "Epithelial + Macrophage": {
+    "n_cells": 4009,
+    "pct_of_cells": 0.715
+   },
+   "Epithelial + Endothelial": {
+    "n_cells": 803,
+    "pct_of_cells": 0.143
+   }
+  },
+  "marker_genes_not_in_panel": [],
+  "clustering": {
+   "cells_used_for_clustering": 365600,
+   "pct_cells_with_enough_RNA": 65.2,
+   "n_leiden_clusters": 46,
+   "silhouette_leiden": -0.108,
+   "silhouette_marker_types": -0.03,
+   "cluster_purity": 0.515
+  },
+  "cell_type_pct": {
+   "Unassigned": 41.2,
+   "Macrophage": 22.8,
+   "Fibroblast": 9.2,
+   "T (other)": 7.3,
+   "Endothelial": 5.1,
+   "Smooth muscle": 3.4,
+   "B": 3.1,
+   "mregDC": 2.4,
+   "Plasma": 1.6,
+   "CD8 T": 1.2,
+   "Epithelial": 1.0,
+   "Neutrophil": 0.9,
+   "Mast": 0.5,
+   "Treg": 0.3
+  },
+  "mregDC_Treg_test": {
+   "n_mregDC": 13236,
+   "n_Treg": 1493,
+   "pct_mregDC_with_Treg_within_30um": 5.2,
+   "pct_expected_by_chance": 5.0,
+   "enrichment_ratio": 1.05,
+   "p_value_permutation": 0.2108
+  },
+  "analysis_runtime_s": 43.1,
+  "region": "whole sample"
+ },
+ "whole_sample | Baysor+prior (Method 2, reference)": {
+  "n_transcripts_total (excl. blanks)": 5999889,
+  "pct_blank_probes_inside_cells": 62.36,
+  "n_transcripts_assigned": 4161786,
+  "frac_transcripts_assigned": 0.6936,
+  "n_cells": 237955,
+  "transcripts_per_cell_median": 15.0,
+  "transcripts_per_cell_mean": 17.49,
+  "genes_per_cell_median": 11.0,
+  "genes_per_cell_mean": 11.8,
+  "approx_diameter_median": 8.77,
+  "impossible_marker_pairs": {
+   "T cell + Epithelial": {
+    "n_cells": 892,
+    "pct_of_cells": 0.375
+   },
+   "T cell + B cell": {
+    "n_cells": 849,
+    "pct_of_cells": 0.357
+   },
+   "T cell + Fibroblast": {
+    "n_cells": 2568,
+    "pct_of_cells": 1.079
+   },
+   "Epithelial + Fibroblast": {
+    "n_cells": 509,
+    "pct_of_cells": 0.214
+   },
+   "Epithelial + Macrophage": {
+    "n_cells": 3932,
+    "pct_of_cells": 1.652
+   },
+   "Epithelial + Endothelial": {
+    "n_cells": 764,
+    "pct_of_cells": 0.321
+   }
+  },
+  "marker_genes_not_in_panel": [],
+  "clustering": {
+   "cells_used_for_clustering": 237955,
+   "pct_cells_with_enough_RNA": 100.0,
+   "n_leiden_clusters": 25,
+   "silhouette_leiden": -0.106,
+   "silhouette_marker_types": -0.021,
+   "cluster_purity": 0.53
+  },
+  "cell_type_pct": {
+   "Macrophage": 36.1,
+   "Unassigned": 19.7,
+   "T (other)": 10.8,
+   "Fibroblast": 10.5,
+   "Endothelial": 5.6,
+   "mregDC": 3.4,
+   "Smooth muscle": 3.0,
+   "B": 3.0,
+   "CD8 T": 2.2,
+   "Epithelial": 2.1,
+   "Plasma": 1.7,
+   "Neutrophil": 1.2,
+   "Treg": 0.4,
+   "Mast": 0.4
+  },
+  "mregDC_Treg_test": {
+   "n_mregDC": 8091,
+   "n_Treg": 962,
+   "pct_mregDC_with_Treg_within_30um": 4.1,
+   "pct_expected_by_chance": 3.7,
+   "enrichment_ratio": 1.08,
+   "p_value_permutation": 0.1489
+  },
+  "analysis_runtime_s": 25.0,
+  "region": "whole sample"
+ }
+}
