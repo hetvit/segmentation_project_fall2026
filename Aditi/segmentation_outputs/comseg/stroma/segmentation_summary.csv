@@ -1,0 +1,2 @@
+method,prior,region,input_transcripts,assigned,unassigned,assignment_rate_pct,n_cells,cells_per_mm2,median_transcripts,mean_transcripts,median_genes,mean_genes,median_area_um2,area_iqr_um2,runtime_s,peak_mem_gb
+ComSeg,cellpose_segmentation (with_prior),stroma,160327,159809,518,99.68,10668,10668.0,12.0,14.99,10.0,10.75,19.19,22.67,90.7,3.25

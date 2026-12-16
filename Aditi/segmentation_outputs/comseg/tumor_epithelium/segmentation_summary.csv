@@ -1,0 +1,2 @@
+method,prior,region,input_transcripts,assigned,unassigned,assignment_rate_pct,n_cells,cells_per_mm2,median_transcripts,mean_transcripts,median_genes,mean_genes,median_area_um2,area_iqr_um2,runtime_s,peak_mem_gb
+ComSeg,cellpose_segmentation (with_prior),tumor_epithelium,189096,188499,597,99.68,8904,8904.0,16.0,21.17,11.0,12.43,24.89,32.58,103.9,3.08

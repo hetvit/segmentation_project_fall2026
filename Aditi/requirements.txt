@@ -1,0 +1,3 @@
+comseg==1.8.5
+pandas>=2.0,<3
+shapely>=2.0

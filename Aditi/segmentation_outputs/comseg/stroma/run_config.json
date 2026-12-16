@@ -1,0 +1,57 @@
+{
+  "software": {
+    "comseg": "1.8.5",
+    "python": "3.12.2",
+    "shapely": "2.1.2"
+  },
+  "hardware": {
+    "machine": "arm64",
+    "system": "macOS-14.4-arm64-arm-64bit",
+    "processor": "arm"
+  },
+  "parameters": {
+    "community_detection": "with_prior",
+    "prior_name": "cellpose_segmentation",
+    "dict_scale": {
+      "x": 1,
+      "y": 1,
+      "z": 1
+    },
+    "mean_cell_diameter": 15,
+    "max_cell_radius": 15,
+    "k_nearest_neighbors": 10,
+    "edge_weight": {
+      "n_neighbors": 40,
+      "distance": "pearson",
+      "sampling_size": 10000
+    },
+    "clustering": "leiden, resolution 1, n_pcs 3, min_merge_correlation 0.8",
+    "norm_vector": false,
+    "seed": 0
+  },
+  "region_box_um": {
+    "x_min": "5500",
+    "x_max": "6500",
+    "y_min": "3250",
+    "y_max": "4250"
+  },
+  "crop_um": null,
+  "runtime_s": 90.7,
+  "peak_mem_gb": 3.25,
+  "preprocessing": [
+    "in_core renamed to in_scoring_box",
+    "ComSeg run in 2D (z set to 0); original global_z kept in outputs",
+    "landmark centroids = mean x/y of transcripts per Cellpose cell",
+    "all transcripts incl. 50 um buffer and Blank probes used for segmentation"
+  ],
+  "definitions": {
+    "centroid": "mean x/y of a cell's assigned non-Blank transcripts",
+    "area_um2": "area of shapely concave hull (ratio 0.3) of the same transcripts",
+    "cell_id": "renumbered 1..N per region; 0 = unassigned",
+    "boundary_cells": "cell metrics use cells whose centroid is in the scoring box (provisional)"
+  },
+  "deviations": [
+    "no nuclei available: Cellpose cells used as ComSeg landmarks",
+    "boundaries inferred from transcripts, not native ComSeg polygons"
+  ]
+}
