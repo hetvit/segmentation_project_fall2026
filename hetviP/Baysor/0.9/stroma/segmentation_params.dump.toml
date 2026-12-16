@@ -1,0 +1,51 @@
+# CLI params: `./tools/baysor-0.9.0-macos-arm64/bin/baysor run -x global_x -y global_y -g gene -m 3 -s 3 --scale-std 100% --iters 500 --n-clusters 1 --threads 16 --prior-segmentation-confidence 0.9 -o /tmp/pt43-priors.gnhqPidb/stroma_0.9 hetviT/Proseg/shared_regions/stroma_transcripts.csv :cellpose_segmentation`
+threads = 16
+[molecules]
+x = "global_x"
+y = "global_y"
+z = "z"
+gene = "gene"
+qv = "qv"
+force_2d = false
+min_molecules_per_gene = 1
+exclude_genes = ""
+min_molecules_per_cell = 3
+confidence_nn_id = 5
+min_qv = -1
+x_min = -inf
+x_max = inf
+y_min = -inf
+y_max = inf
+z_min = -inf
+z_max = inf
+
+[prior]
+type = "column"
+path = ""
+column_name = "cellpose_segmentation"
+unassigned_label = "0"
+min_molecules_per_segment = 2
+estimate_scale_from_prior = false
+
+[segmentation]
+scale = 3
+scale_std = "100%"
+cluster_method = "mrf"
+n_clusters = 1
+cluster_resolution = 1
+cluster_graph_k = 15
+cluster_n_dims = 20
+cluster_basis_sample_size = 100000
+prior_segmentation_confidence = 0.9
+iters = 500
+tol = 0
+n_cells_init = 45069
+nuclei_genes = ""
+cyto_genes = ""
+
+[plotting]
+gene_composition_neigborhood = 54
+min_pixels_per_cell = 15
+max_plot_size = 3000
+max_z_slices = 10
+ncv_method = "ri"
