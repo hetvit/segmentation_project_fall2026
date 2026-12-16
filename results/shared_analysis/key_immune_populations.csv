@@ -1,0 +1,55 @@
+method,region,population,count,fraction
+Published,stem_immunity,Treg,383,0.05987181491324058
+Published,stem_immunity,mregDC,62,0.009692043145224325
+Published,stem_immunity,TCF7+ T,414,0.06471783648585275
+Cellpose,stem_immunity,Treg,235,0.036372078625599755
+Cellpose,stem_immunity,mregDC,47,0.00727441572511995
+Cellpose,stem_immunity,TCF7+ T,232,0.03590775421761337
+Baysor_no_prior,stem_immunity,Treg,292,0.031179925253603843
+Baysor_no_prior,stem_immunity,mregDC,62,0.006620395088093967
+Baysor_no_prior,stem_immunity,TCF7+ T,311,0.03320875600640683
+Baysor_with_prior,stem_immunity,Treg,258,0.031808654913081
+Baysor_with_prior,stem_immunity,mregDC,50,0.006164468006411046
+Baysor_with_prior,stem_immunity,TCF7+ T,240,0.029589446430773023
+ComSeg,stem_immunity,Treg,260,0.03550942365473914
+ComSeg,stem_immunity,mregDC,52,0.0071018847309478285
+ComSeg,stem_immunity,TCF7+ T,232,0.031685331876536466
+ProSeg,stem_immunity,Treg,205,0.035363118854579954
+ProSeg,stem_immunity,mregDC,38,0.006555114714507504
+ProSeg,stem_immunity,TCF7+ T,263,0.04536829394514404
+Published,tumor_epithelium,Treg,205,0.029530394698934023
+Published,tumor_epithelium,mregDC,60,0.00864304235090752
+Published,tumor_epithelium,TCF7+ T,99,0.014261019878997408
+Cellpose,tumor_epithelium,Treg,87,0.015627806718160588
+Cellpose,tumor_epithelium,mregDC,39,0.007005568528830609
+Cellpose,tumor_epithelium,TCF7+ T,33,0.005927788755164361
+Baysor_no_prior,tumor_epithelium,Treg,128,0.013061224489795919
+Baysor_no_prior,tumor_epithelium,mregDC,83,0.00846938775510204
+Baysor_no_prior,tumor_epithelium,TCF7+ T,48,0.004897959183673469
+Baysor_with_prior,tumor_epithelium,Treg,113,0.013273816515916833
+Baysor_with_prior,tumor_epithelium,mregDC,70,0.008222718195700694
+Baysor_with_prior,tumor_epithelium,TCF7+ T,43,0.00505109832021614
+ComSeg,tumor_epithelium,Treg,91,0.013918629550321198
+ComSeg,tumor_epithelium,mregDC,49,0.007494646680942184
+ComSeg,tumor_epithelium,TCF7+ T,40,0.0061180789232181095
+ProSeg,tumor_epithelium,Treg,55,0.01096054204862495
+ProSeg,tumor_epithelium,mregDC,46,0.009166998804304504
+ProSeg,tumor_epithelium,TCF7+ T,33,0.00657632522917497
+Published,stroma,Treg,235,0.04616895874263261
+Published,stroma,mregDC,31,0.006090373280943025
+Published,stroma,TCF7+ T,166,0.03261296660117878
+Cellpose,stroma,Treg,147,0.02468513853904282
+Cellpose,stroma,mregDC,29,0.004869857262804366
+Cellpose,stroma,TCF7+ T,110,0.018471872376154493
+Baysor_no_prior,stroma,Treg,185,0.02084976896201961
+Baysor_no_prior,stroma,mregDC,35,0.003944550884706413
+Baysor_no_prior,stroma,TCF7+ T,137,0.015440099177279386
+Baysor_with_prior,stroma,Treg,177,0.023037875829754
+Baysor_with_prior,stroma,mregDC,37,0.004815827150852532
+Baysor_with_prior,stroma,TCF7+ T,132,0.017180788754392814
+ComSeg,stroma,Treg,154,0.023199758963543236
+ComSeg,stroma,mregDC,33,0.004971376920759264
+ComSeg,stroma,TCF7+ T,111,0.016721904188008438
+ProSeg,stroma,Treg,94,0.017809776430466086
+ProSeg,stroma,mregDC,23,0.004357711254262978
+ProSeg,stroma,TCF7+ T,115,0.02178855627131489
