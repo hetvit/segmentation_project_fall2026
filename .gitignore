@@ -29,3 +29,5 @@ __pycache__/
 # ProSeg debugging files
 membership_debug.txt
 rebalanced_membership_debug.txt
+# Shared intermediate transcript assignments
+results/shared_analysis/**/transcript_assignments.csv.gz
