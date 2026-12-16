@@ -31,3 +31,5 @@ membership_debug.txt
 rebalanced_membership_debug.txt
 # Shared intermediate transcript assignments
 results/shared_analysis/**/transcript_assignments.csv.gz
+
+shared_analysis/results/**/transcript_assignments.csv.gz

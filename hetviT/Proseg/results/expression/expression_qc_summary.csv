@@ -1,4 +1,0 @@
-region,cells_before_qc,cells_after_qc,cells_removed,retention_pct,n_genes,total_transcripts
-stem_immunity,12851,5797,7054,45.10933001322854,479,105416
-tumor_epithelium,8704,5018,3686,57.6516544117647,479,121310
-stroma,10405,5278,5127,50.72561268620856,479,107553

@@ -1,7 +1,0 @@
-region,annotation_level,total_cells,classified_cells,unknown_cells,classified_pct
-stem_immunity,type_lvl1,5797,5365,432,92.54786958771778
-stem_immunity,type_lvl2,5797,4554,1243,78.55787476280835
-tumor_epithelium,type_lvl1,5018,3982,1036,79.35432443204463
-tumor_epithelium,type_lvl2,5018,3452,1566,68.79234754882424
-stroma,type_lvl1,5278,4748,530,89.95831754452445
-stroma,type_lvl2,5278,4179,1099,79.17771883289124
