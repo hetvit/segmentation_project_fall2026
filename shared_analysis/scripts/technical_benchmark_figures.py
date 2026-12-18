@@ -376,7 +376,7 @@ for ax, region, label, panel in zip(
         )
 
     ax.set_title(label)
-    ax.set_xlabel("Neighborhood radius (Âµm)")
+    ax.set_xlabel(r"Neighborhood radius ($\mu$m)")
     ax.set_xticks([10, 20, 30])
     ax.set_ylim(0, neighbor["mean_contamination_pct"].max() * 1.15)
     ax.grid(axis="y", alpha=0.2)
